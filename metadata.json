@@ -1,0 +1,5 @@
+{
+  "name": "CDMX Transport Bot",
+  "description": "A Telegram-style bot that provides the latest information on the Mexico City Metro and Metrobús systems by searching Twitter for real-time updates.",
+  "requestFramePermissions": []
+}
